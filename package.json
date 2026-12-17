@@ -1,1 +1,1 @@
-{"name":"multiverse-riftbound","version":"1.0.0","private":true,"scripts":{"test":"node tests/smoke.mjs","start":"npx serve ."}}
+{"description":"Riftbound — Ashes of the Ninth Winter. Original Norse-myth action-adventure browser game.","name":"multiverse-riftbound","private":true,"scripts":{"start":"npx serve .","test":"node tests/smoke.mjs"},"version":"2.0.0"}
