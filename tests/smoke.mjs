@@ -1,0 +1,1 @@
+import fs from 'node:fs';const h=fs.readFileSync('index.html','utf8');for(const s of ['RIFTBOUND','admin-check.js','© Ronee Medhi','Neon Kyoto','lang','Cosmology Codex','ANCHOR','stability','Origin Spark','incursion'])if(!h.includes(s))throw new Error(s);if(/Marvel|Wakanda|Asgard/.test(h))throw new Error('IP');console.log('smoke ok')
