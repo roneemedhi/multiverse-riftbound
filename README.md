@@ -1,6 +1,7 @@
 # Riftbound — Ashes of the Ninth Winter
 
-Live Production App: https://multiverse.productbyronee.me
+🚀 **Live Interactive Demo:** [Launch App](https://multiverse.productbyronee.me)  
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
 Original Norse-myth action-adventure browser game. All characters, realms, story, weapon, enemies, dialogue and art are original; only broad action-adventure mechanics are used (over-shoulder camera, melee combos, dodge/block/parry, a throwable-and-recallable weapon, companion support, realm travel and a boss fight). No copied characters, names, assets, music or story from any existing game or film.
 
@@ -33,6 +34,3 @@ Prediction only, no guarantee: activation >55% start-to-first-kill, median sessi
 
 ## Run
 Open `index.html` via a static server, or `npm start`. Tests: `npm test`.
-
-## Full Executive Portfolio
-https://productbyronee.me
