@@ -1,36 +1,57 @@
-# Riftbound — Ashes of the Ninth Winter
+# Riftbound, Ashes of the Ninth Winter
+
+An original Norse-myth action-adventure browser game. Portal travel, timeline stability and a boss fight, playable instantly in a tab.
 
 🚀 **Live Interactive Demo:** [Launch App](https://multiverse.productbyronee.me)  
 🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
-Original Norse-myth action-adventure browser game. All characters, realms, story, weapon, enemies, dialogue and art are original; only broad action-adventure mechanics are used (over-shoulder camera, melee combos, dodge/block/parry, a throwable-and-recallable weapon, companion support, realm travel and a boss fight). No copied characters, names, assets, music or story from any existing game or film.
+![Riftbound browser game opening scene in an original Norse-myth realm with the hero and HUD](docs/preview-desktop.jpg)
 
-You are Soren Vale, oath-keeper of the Broken Gate, travelling with the scout Wren. Fight through four original realms — Hrimfell the snow forest, Cinderreach, Mistmere and Starfall Hollow — lighting three realm seals and clearing each realm's guardians to open the stone gate, then face Brimjaw, Keeper of the Broken Gate.
+## Overview
 
-## Features
-- Third-person over-shoulder camera with pointer-lock mouse look, drag fallback and touch camera.
-- Light 3-hit combo, heavy attack, dodge roll with i-frames, block and perfect parry, lock-on.
-- Winterfang, an original frost axe: throw it to freeze foes, recall it through them for return damage.
-- Companion Wren follows, gives contextual subtitle hints and fires a stunning arrow on command.
-- Four realms with distinct palettes, weather particles, aurora, snow/ash fall and enemy mixes (Hollow Wights, wolves, brutes, wraiths).
-- Boss fight with slam AoE ring, charge attack and summon phases at 66% / 33% health.
-- HUD: objective tracker, compass, health/stamina/wrath bars, combo counter, ability cooldowns, boss bar, damage numbers, cinematic letterbox for realm and boss intros.
-- Progression: XP, levels, shards, health/wrath/shard pickups, wrath shockwave at full meter.
-- Mobile: virtual joystick, ATK/HEAVY/AXE/DODGE/BLOCK/WREN touch buttons, responsive HUD.
-- Localisation: English default, Hindi, Japanese, Spanish, French.
-- Procedural WebAudio wind, whooshes and hits. No audio samples. Free, ₹0.
+An original Norse-myth action-adventure browser game. Portal travel, timeline stability and a boss fight, playable instantly in a tab.
 
-## Controls
-WASD/arrows move · mouse camera · click light combo · right-click heavy · F throw/recall axe · Space dodge · Q block/parry · R Wren's arrow · T lock-on · V wrath (full meter) · E realm gate · Shift sprint · P pause. Touch controls appear on mobile.
+## Who it is for
 
-## Competitors / market
-- Browser action games on CrazyGames/Poki: large catalogues, few cinematic third-person melee loops.
-- Downloadable AAA action-adventures: deep combat, not instant-play in a browser tab.
-- Three.js demos: visual wow, rarely a complete quest/combat/boss loop.
-Riftbound wedge: instant play, original IP, full combat kit, companion, realm travel and boss in one free page.
+Players who want a cinematic third-person melee game without a download, on desktop or mobile.
 
-## Success metrics
-Prediction only, no guarantee: activation >55% start-to-first-kill, median session >4 min, realm-2 reach >35%, completion >10%, D1 return >8%, share rate >3%, cost ₹0. Kill/pivot if activation <35% after 500 sessions.
+## Key Capabilities
 
-## Run
-Open `index.html` via a static server, or `npm start`. Tests: `npm test`.
+- Third-person over-shoulder camera with pointer-lock mouse look, drag fallback and touch camera
+- Light 3-hit combo, heavy attack, dodge roll, block and perfect parry, lock-on
+- Winterfang, an original frost axe you throw to freeze foes and recall through them
+- Companion Wren follows, gives subtitle hints and fires a stunning arrow on command
+- Four original realms, Hrimfell, Cinderreach, Mistmere and Starfall Hollow, with distinct palettes, weather and enemy mixes
+- Boss fight against Brimjaw, Keeper of the Broken Gate, with slam, charge and summon phases
+- HUD with objective tracker, compass, health, stamina and wrath bars, and a boss bar
+- XP, levels, shards and pickups, plus a wrath shockwave at full meter
+- Mobile virtual joystick and touch buttons, localisation in English, Hindi, Japanese, Spanish and French
+- Procedural WebAudio sound, no audio samples. Free to play
+
+## Status and notes
+
+All characters, realms, story, weapon, enemies, dialogue and art are original. No copied characters, names, assets, music or story from any existing game or film.
+
+Controls: WASD or arrows move, mouse camera, click light combo, right-click heavy, F throw or recall axe, Space dodge, Q block or parry, R Wren's arrow, T lock-on, V wrath, E realm gate, Shift sprint, P pause. Touch controls appear on mobile.
+
+## Tech Stack
+
+HTML with JavaScript and CSS in `index.html` and `src/`. No build step.
+
+## Quickstart
+
+```bash
+git clone https://github.com/roneemedhi/multiverse-riftbound.git
+cd multiverse-riftbound
+npm start
+```
+
+Tests: `npm test`. Or open `index.html` through any static server.
+
+## Contributing
+
+Issues and pull requests are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first and keep changes focused. Never commit secrets or personal information.
+
+## Licence
+
+See [LICENSE](LICENSE).
