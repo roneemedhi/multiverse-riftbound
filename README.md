@@ -7,6 +7,8 @@ An original Norse-myth action-adventure browser game. Portal travel, timeline st
 
 ![Riftbound browser game opening scene in an original Norse-myth realm with the hero and HUD](docs/preview-desktop.jpg)
 
+![Phone preview](docs/preview-phone.jpg)
+
 ## Overview
 
 An original Norse-myth action-adventure browser game. Portal travel, timeline stability and a boss fight, playable instantly in a tab.
