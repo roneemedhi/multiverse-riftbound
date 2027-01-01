@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-const h=fs.readFileSync('index.html','utf8');
+const h=fs.readFileSync('index.html','utf8')+fs.readFileSync('src/game.js','utf8');
 const required=[
  'RIFTBOUND','ASHES OF THE NINTH WINTER','admin-check.js','© Ronee Medhi',
  'HRIMFELL','CINDERREACH','MISTMERE','STARFALL HOLLOW',
