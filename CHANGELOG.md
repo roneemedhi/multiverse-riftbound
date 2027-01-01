@@ -1,4 +1,10 @@
 # Changelog
+
+## [2.1.0] - 2027-01-01
+- AA light and dark UI themes with external pre-paint theme.js and an aria-pressed toggle; the 3D winter scene itself is unchanged.
+- Inline style and module script moved to src/styles.css and src/game.js; CSP in _headers, external scripts only, Three.js CDN and the import map allowed explicitly by origin and hash, no unsafe-inline script.
+- No numeric inputs on this page, game values stay inside the simulation. Interactive 3D kept, this is a spatial action game and the realm travel is the point.
+
 ## 2.0.0
 - Full revamp: original Norse-myth action-adventure, "Ashes of the Ninth Winter".
 - Third-person over-shoulder camera, light/heavy combos, dodge roll, block/perfect parry, lock-on, sprint.
